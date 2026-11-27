@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Board — Real Black Friday Deals, Checked 27 Nov 2026</title>
+<meta name="description" content="Nineteen real Black Friday and Cyber Monday deals, each price-checked at its store. Search and filter by category, store and discount.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="mark" aria-hidden="true">%</span>
+    <div>
+      <h1>Bargain Board</h1>
+      <p class="tagline">Real Black Friday deals — checked, not just advertised.</p>
+    </div>
+  </div>
+  <p class="dates">Black Friday 27 Nov &ndash; Cyber Monday 30 Nov 2026 &middot; Prices verified 27 Nov 2026</p>
+</header>
+
+<section class="summary" id="summary" aria-live="polite"></section>
+
+<section class="controls" aria-label="Find a deal">
+  <label class="search">
+    <span>Search</span>
+    <input id="search" type="search" placeholder="Try &ldquo;AirPods&rdquo;, &ldquo;OLED&rdquo;, &ldquo;vacuum&rdquo;&hellip;" autocomplete="off">
+  </label>
+  <div class="chips" id="category-chips" role="group" aria-label="Category"></div>
+  <div class="selects">
+    <label>Store
+      <select id="store-filter"></select>
+    </label>
+    <label>Min. discount
+      <select id="discount-filter">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort-filter">
+        <option value="best">Best deal first</option>
+        <option value="discount">Biggest % off</option>
+        <option value="saving">Biggest $ saving</option>
+        <option value="price-low">Lowest price</option>
+        <option value="price-high">Highest price</option>
+      </select>
+    </label>
+    <label class="check"><input id="real-only" type="checkbox"> Real deals only</label>
+  </div>
+</section>
+
+<p class="count" id="count" aria-live="polite"></p>
+<main id="deals" class="grid"></main>
+<p class="empty" id="empty" hidden>No deals match that search. Try a different word, store or discount.</p>
+
+<section class="how">
+  <h2>How we check a deal</h2>
+  <ol>
+    <li><strong>Read the price at the store</strong> (or in a deals source that names the store) — never from a sale banner alone.</li>
+    <li><strong>Compare sale vs usual price</strong> and work out the real percentage. A big sticker on an inflated “was” price is not a deal.</li>
+    <li><strong>Give it a verdict:</strong> <span class="badge real">REAL DEAL</span> a new low or a huge cut, <span class="badge strong">STRONG PRICE</span> a deep genuine cut, <span class="badge solid">SOLID DEAL</span> a fair saving, <span class="badge weak">WEAK</span> a small or bundle-only cut.</li>
+    <li><strong>Show the check time and source</strong> on every card, so you can see how fresh the price is.</li>
+  </ol>
+  <p class="note">Every card links to the store’s own search for that exact product. Prices move during the sale — always check the store link before you buy. This site loads no network content of its own; all deals live in its own files.</p>
+</section>
+
+<footer>
+  <p>Bargain Board — an independent deal finder. Not affiliated with Amazon, Best Buy, Walmart, Target or any brand shown. Store and brand names belong to their owners.</p>
+</footer>
+</body>
+</html>
