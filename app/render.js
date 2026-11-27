@@ -31,12 +31,12 @@ export function renderSummary(deals, element) {
   }
 }
 
-export function renderDeals(deals, element, emptyElement, countElement) {
+export function renderDeals(deals, element, emptyElement, countElement, sortLabel) {
   element.textContent = '';
   emptyElement.hidden = deals.length !== 0;
   countElement.textContent = deals.length === 0
     ? ''
-    : 'Showing ' + deals.length + (deals.length === 1 ? ' deal' : ' deals') + ' — sorted best deal first. Prices checked 27 Nov 2026.';
+    : 'Showing ' + deals.length + (deals.length === 1 ? ' deal' : ' deals') + ' — sorted ' + sortLabel + '. Prices checked 27 Nov 2026.';
   for (const deal of deals) {
     const card = document.createElement('article');
     card.className = 'card ' + deal.verdict;

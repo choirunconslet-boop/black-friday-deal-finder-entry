@@ -20,8 +20,18 @@ const realOnly = document.getElementById('real-only');
 
 const controls = { query: '', category: 'All', store: 'All', minDiscount: 0, sort: 'best', realOnly: false };
 
+// The words the count line uses for the active sort, so it never claims the
+// list is "sorted best deal first" when the shopper picked another order.
+const SORT_LABELS = {
+  best: 'best deal first',
+  discount: 'biggest % off first',
+  saving: 'biggest $ saving first',
+  'price-low': 'lowest price first',
+  'price-high': 'highest price first',
+};
+
 function refresh() {
-  renderDeals(applyFilters(DEALS, controls), grid, empty, count);
+  renderDeals(applyFilters(DEALS, controls), grid, empty, count, SORT_LABELS[controls.sort]);
 }
 
 for (const category of CATEGORIES) {
